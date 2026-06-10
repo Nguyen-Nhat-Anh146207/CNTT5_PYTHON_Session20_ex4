@@ -1,0 +1,14 @@
+[2026-06-11 01:22:24,650] - [INFO] - Coach viewed the team roster.
+[2026-06-11 01:22:38,949] - [INFO] - Signed new player Ssfff with salary 12000000.0
+[2026-06-11 01:22:41,364] - [INFO] - Coach viewed the team roster.
+[2026-06-11 01:22:47,263] - [INFO] - System shutdown.
+[2026-06-11 01:23:22,434] - [INFO] - Coach viewed the team roster.
+[2026-06-11 01:23:32,099] - [WARNING] - Failed to sign player - Duplicate player ID P01
+[2026-06-11 01:23:49,956] - [INFO] - Signed new player Anh with salary 120000.0
+[2026-06-11 01:23:52,271] - [INFO] - Coach viewed the team roster.
+[2026-06-11 01:24:07,234] - [WARNING] - Failed to update player - Player ID P007 not found
+[2026-06-11 01:24:31,255] - [INFO] - Updated player P01 salary from 5000.0 to 120003.0
+[2026-06-11 01:24:34,226] - [INFO] - Coach viewed the team roster.
+[2026-06-11 01:24:47,679] - [INFO] - Updated player P01 status from Active to Benched
+[2026-06-11 01:24:51,829] - [INFO] - Generated monthly payroll report. Total: 186501.5
+[2026-06-11 01:24:57,367] - [INFO] - System shutdown.
